@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" fill="none" role="img" aria-label="Meridian Workplace Group">
+  <rect x="2" y="6" width="28" height="28" rx="6" fill="#0d9488"/>
+  <path d="M10 26V14h4.2c2.4 0 3.9 1.3 3.9 3.4 0 1.5-.8 2.5-2.1 2.9l2.8 5.7h-2.5l-2.4-5.1H12.4V26H10zm2.4-7h1.6c1.1 0 1.7-.5 1.7-1.4 0-.9-.6-1.4-1.7-1.4h-1.6v2.8z" fill="#fff"/>
+  <text x="38" y="26" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#1a2332">Meridian</text>
+  <text x="38" y="36" font-family="system-ui, sans-serif" font-size="9" font-weight="500" fill="#64748b" letter-spacing="0.08em">WORKPLACE GROUP</text>
+</svg>

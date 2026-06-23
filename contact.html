@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Meridian Workplace Group — corporate headquarters in Dallas and regional offices in Chicago, Toronto, and London.">
+  <title>Contact — Meridian Workplace Group</title>
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-link" aria-label="Meridian Workplace Group home">
+        <img src="assets/img/logo.svg" alt="Meridian Workplace Group">
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="locations.html">Locations</a>
+        <a href="leadership.html">Leadership</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-compact">
+      <div class="container">
+        <span class="hero-tagline">Contact</span>
+        <h1>Let's talk about your portfolio</h1>
+        <p class="hero-subhead">Whether you're managing 5 buildings or 50, we'd like to hear about your tenant service goals.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <h2>Our offices</h2>
+          <ul class="office-list">
+            <li>
+              <h3>Dallas — Headquarters</h3>
+              <p>2100 Ross Avenue, Suite 1400<br>Dallas, TX 75201<br>United States</p>
+            </li>
+            <li>
+              <h3>Chicago — Regional Center</h3>
+              <p>233 S Wacker Drive, Suite 4200<br>Chicago, IL 60606<br>United States</p>
+            </li>
+            <li>
+              <h3>Toronto — Regional Center</h3>
+              <p>100 King Street West, Suite 5600<br>Toronto, ON M5X 1C9<br>Canada</p>
+            </li>
+            <li>
+              <h3>London — Regional Center</h3>
+              <p>25 Old Broad Street<br>London EC2N 1HQ<br>United Kingdom</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-form">
+          <h2>Send us a message</h2>
+          <form action="#" method="post" onsubmit="event.preventDefault();">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="first-name">First name</label>
+                <input type="text" id="first-name" name="first-name" autocomplete="given-name" required>
+              </div>
+              <div class="form-group">
+                <label for="last-name">Last name</label>
+                <input type="text" id="last-name" name="last-name" autocomplete="family-name" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+            <div class="form-group">
+              <label for="company">Company</label>
+              <input type="text" id="company" name="company" autocomplete="organization">
+            </div>
+            <div class="form-group">
+              <label for="inquiry-type">Inquiry type</label>
+              <select id="inquiry-type" name="inquiry-type">
+                <option value="">Select an option</option>
+                <option value="portfolio">Portfolio services inquiry</option>
+                <option value="existing">Existing client support</option>
+                <option value="partnership">Vendor / partnership</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Tell us about your portfolio and what you're looking for..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/img/logo.svg" alt="Meridian Workplace Group">
+          <p>Tenant and workplace experience services for Class A office portfolios. One standard of service, delivered regionally at scale.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="leadership.html">Leadership</a></li>
+            <li><a href="locations.html">Locations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Tenant Service Desk</a></li>
+            <li><a href="services.html">Access &amp; Credentials</a></li>
+            <li><a href="services.html">Move / Add / Change</a></li>
+            <li><a href="services.html">Conference &amp; Amenity</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Headquarters</h4>
+          <ul>
+            <li>2100 Ross Avenue, Suite 1400</li>
+            <li>Dallas, TX 75201</li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Meridian Workplace Group. All rights reserved.</span>
+        <span class="footer-disclaimer">Fictional company created for demonstration purposes.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
